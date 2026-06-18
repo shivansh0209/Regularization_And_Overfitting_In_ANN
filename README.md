@@ -386,9 +386,9 @@ ANN-Regularization-and-Overfitting/
 │   ├── Regularization_Loss_Curves/
 │   ├── Loss_curves/
 │
-├── requirements.txt
+├── req.txt
 ├── README.md
-└── LICENSE
+└── RETROSPECTIVE.md
 ```
 
 ---
